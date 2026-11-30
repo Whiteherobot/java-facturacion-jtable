@@ -65,3 +65,7 @@ La segunda parte del ejercicio, con modificar y eliminar registros, está en
 - Gabriela Rocano
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
